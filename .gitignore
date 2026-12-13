@@ -1,0 +1,14 @@
+# System
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Edytory
+.vscode/
+.idea/
+*.swp
+
+# Narzędzia
+node_modules/
+*.log
+.env
