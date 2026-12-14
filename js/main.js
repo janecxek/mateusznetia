@@ -251,10 +251,9 @@
   let lastFocus = null;
   const zoomBtn = $('#zoomBtn'), chScroll = $('#chScroll');
   const setZoom = on => { chScroll.classList.toggle('is-zoom', on); zoomBtn.setAttribute('aria-pressed', on); zoomBtn.textContent = on ? 'Pomniejsz' : 'Powiększ'; };
-  const openModal = (id, pkg) => {
+  const openModal = id => {
     const m = $('#m-' + id); if (!m || m.classList.contains('is-open')) return;
     if (menuOpen()) setMenu(false);
-    if (id === 'callback') { const pk = $('.cb-pkg', m); pk.hidden = !pkg; if (pkg) $('b', pk).textContent = pkg; }
     if (id === 'kanaly') { setZoom(false); chScroll.scrollTop = 0; }
     m._lastFocus = document.activeElement;
     m.classList.add('is-open'); m.style.zIndex = 80 + $$('.modal.is-open').length; m.setAttribute('aria-hidden', 'false'); lock(true);
@@ -266,7 +265,6 @@
     const lf = m._lastFocus; m.style.zIndex = '';
     lf && lf.focus && lf.focus({ preventScroll: true });
   };
-  $$('[data-callback]').forEach(b => b.addEventListener('click', () => openModal('callback', b.hasAttribute('data-from-picker') ? current.say : '')));
   $$('[data-modal]').forEach(b => b.addEventListener('click', () => openModal(b.dataset.modal)));
   $$('.modal').forEach(m => $$('[data-close]', m).forEach(c => c.addEventListener('click', () => closeModal(m))));
   zoomBtn.addEventListener('click', () => setZoom(!chScroll.classList.contains('is-zoom')));
@@ -281,30 +279,6 @@
     const open = $$('.modal.is-open'); if (open.length) return closeModal(open.sort((a, b) => (+b.style.zIndex || 0) - (+a.style.zIndex || 0))[0]);
     if (menuOpen()) setMenu(false);
   });
-
-  /* ---------- callback forms (demo) ---------- */
-  const toast = $('#toast'); let tt;
-  const showToast = msg => { toast.textContent = msg; toast.classList.add('is-on'); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('is-on'), 4200); };
-  $$('form.cb').forEach(f => f.addEventListener('submit', e => {
-    e.preventDefault();
-    let ok = true;
-    ['name', 'phone'].forEach(n => {
-      const i = f.elements[n], v = i.value.trim();
-      const bad = n === 'phone' ? v.replace(/\D/g, '').length < 9 : v.length < 2;
-      i.classList.toggle('is-err', bad); if (bad && ok) { i.focus(); ok = false; }
-    });
-    if (!ok) { showToast('Podaj imię i numer telefonu (9 cyfr).'); return; }
-    const cbx = f.elements.consent, err = $('.cb__err', f);
-    if (cbx && !cbx.checked) {
-      err.hidden = false; cbx.setAttribute('aria-invalid', 'true'); f.classList.add('cb--need-consent');
-      cbx.focus({ preventScroll: true }); return;
-    }
-    f.reset();
-    const m = f.closest('.modal'); if (m) closeModal(m);
-    showToast('Dziękuję! Oddzwonię w ciągu [czas – do potwierdzenia]');
-  }));
-  $$('form.cb input').forEach(i => i.addEventListener('input', () => i.classList.remove('is-err')));
-  $$('form.cb input[name=consent]').forEach(c => c.addEventListener('change', () => { const f = c.form; if (c.checked) { $('.cb__err', f).hidden = true; c.removeAttribute('aria-invalid'); f.classList.remove('cb--need-consent'); } }));
 
   /* ---------- router tile: gentle scroll tilt on touch ---------- */
   const rimg = $('#routerImg');

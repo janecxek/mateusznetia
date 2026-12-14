@@ -4,7 +4,7 @@ Przeczytaj ten plik w całości przed każdą zmianą. To jest pamięć projektu
 
 ## 1. Czym jest projekt
 - **Właściciel:** strona sprzedażowa **Mateusza Czubaka**, niezależnego **Autoryzowanego Partnera Netii** (przedstawiciel handlowy Netia S.A.). Klient dzwoni, Mateusz sprawdza dostępność pod adresem i sprzedaje internet światłowodowy + TV Netii.
-- **Cel strony:** jak najwięcej **telefonów do Mateusza**. Główna akcja to `tel:+48887862459`; drugorzędna to formularz „Oddzwonię do Ciebie”.
+- **Cel strony:** jak najwięcej **telefonów do Mateusza**. Jedyna akcja to `tel:+48887862459` (na telefonach dodatkowo SMS). Formularzy i przycisków „Oddzwonię” nie ma (decyzja klienta).
 - **Domena:** twojanetia.com. Obecnie stoi tam stara strona na WordPressie, którą ta strona zastąpi.
 - **Technologia:** czysty, statyczny HTML/CSS/JS, bez frameworka, bez builda i bez npm. Działa po otwarciu `index.html` przez serwer HTTP i na GitHub Pages.
 
@@ -27,17 +27,17 @@ docs/lista-kanalow-netia.pdf  oryginalna lista kanałów Netii (PDF)
 
 | # | Sekcja (id) | Tło | Cel |
 |---|---|---|---|
-| 1 | Hero (bez id, na górze) | **jasne** + przesuwający się pas kolorowych kropek Netii | Od razu: „Internet do 2 Gb/s. Abonament 0 zł do 12 mies.”, zielony „Zadzwoń”, „Oddzwonię”, pudełko „Router Wi-Fi za darmo” |
+| 1 | Hero (bez id, na górze) | **jasne** + przesuwający się pas kolorowych kropek Netii | Od razu: „Internet do 2 Gb/s. Abonament 0 zł do 12 mies.”, zielony „Zadzwoń”, pudełko „Router Wi-Fi za darmo” |
 | 2 | `#oferty` – Internet + telewizja | **granat** | 3 krótkie karty, w środku **2000 Mb/s – „Polecana · najlepsza cena za prędkość”**; przełącznik „Cena na start / Cena po promocji” |
 | 3 | `#pakiety` – Pakiety na każdą kieszeń | jasnoszare | 30 zł (Nowość) i 40 zł |
-| 4 | `#doradca` – Mateusz | granat | Zaufanie zaraz po cenach: „Nie wiesz, który pakiet?”, zdjęcie (placeholder MC), telefon, formularz |
+| 4 | `#doradca` – Mateusz | granat | Zaufanie zaraz po cenach: „Nie wiesz, który pakiet?”, zdjęcie (placeholder MC), telefon, „Zadzwoń do mnie” |
 | 5 | `#jak` – 3 kroki | białe | Zadzwoń/podaj adres → sprawdzam dostępność → montaż |
 | 6 | `#telewizja` | granat | ok. 240 kanałów S/M/L, HD/4K, nagrywanie, Netia GO, HBO Max + Disney+ 25 zł, lista kanałów (modal z zoomem + PDF) |
 | 7 | `#dobierz` – dobór pakietu w 2 pytaniach | białe | Wskazuje realny pakiet, animowana cena, „Zadzwoń i zamów ten pakiet” |
 | 8 | `#w-cenie` – Co dostajesz | granat | Router, dekoder, Netia GO, Bezpieczny Internet, zdjęcie lifestyle |
 | 9 | Dlaczego Netia | białe | Prawdziwe argumenty |
 | 10 | `#faq` | jasnoszare | Pytania i odpowiedzi |
-| 11 | Końcowe CTA | granat | Zadzwoń + Oddzwonię |
+| 11 | Końcowe CTA | granat | Zadzwoń (+ SMS na telefonach) |
 | 12 | Stopka | ciemna | Pełny drobny druk, dokumenty Netii, dane spółki, polityka prywatności |
 
 Zasada przeplotu: sąsiednie sekcje nigdy nie mają tego samego tła. Ciemne sekcje są granatowe, jasne białe lub jasnoszare.
@@ -122,11 +122,10 @@ Zasada przeplotu: sąsiednie sekcje nigdy nie mają tego samego tła. Ciemne sek
 
 ## 6. Interakcje (js/main.js)
 - **Przełącznik cen „Cena na start / po promocji”:** liczby płynnie przeliczają się do 140 / 85 / 70 zł.
-- **Dobór pakietu (`#dobierz`):** 2 pytania („Internet / Internet + TV”, „1–2 / 3–4 / 5+ osób”) → realny pakiet z cennika (np. 5+ → 2000 Mb/s, Internet 1–2 → 30 zł). Przy pakiecie widać „Powiedz, że chodzi o: …”, a „Wolę, żebyś oddzwonił” przenosi nazwę pakietu do formularza.
-- **Formularze „Oddzwonię”:** imię, telefon, opcjonalnie miejscowość/adres i **wymagana zgoda RODO**; bez zaznaczenia zgody formularz nie wyśle.
-  - ⚠️ **Obecnie to DEMO**: pokazują tylko komunikat „Dziękuję! Oddzwonię w ciągu [czas – do potwierdzenia]” i niczego nie wysyłają.
-  - Do produkcji podłącz backend formularzy (np. Formspree, Web3Forms, Netlify Forms albo własny endpoint), żeby zgłoszenie szło na maila lub SMS Mateusza. Zapytaj właściciela, gdzie mają trafiać zgłoszenia.
-- **Modale:** oddzwonienie, lista kanałów (zoom + link PDF), polityka prywatności. Zamykanie przez ✕, tło i Esc; Lenis jest zatrzymany, gdy modal jest otwarty.
+- **Dobór pakietu (`#dobierz`):** 2 pytania („Internet / Internet + TV”, „1–2 / 3–4 / 5+ osób”) → realny pakiet z cennika (np. 5+ → 2000 Mb/s, Internet 1–2 → 30 zł). Przy pakiecie widać „Powiedz, że chodzi o: …”.
+- **Formularzy brak:** formularze i przyciski „Oddzwonię” zostały usunięte na prośbę klienta. Nie dodawaj ich z powrotem bez zgody. Kontakt tylko telefon i SMS.
+- **Przycisk w `#doradca`:** „Zadzwoń do mnie” (pierwsza osoba, spójna z resztą tekstów i zdjęciem Mateusza).
+- **Modale:** lista kanałów (zoom + link PDF), polityka prywatności. Zamykanie przez ✕, tło i Esc; Lenis jest zatrzymany, gdy modal jest otwarty.
 - **Mobile:**
   - menu burger (pełny ekran; link zamyka menu i przewija do sekcji);
   - **sticky bar na dole z JEDNYM przyciskiem „Zadzwoń: 887 862 459”** (decyzja klienta – nie dodawaj tam „Oddzwoń”); pokazuje się po hero, chowa przy końcowym CTA i stopce;
@@ -150,12 +149,10 @@ Zasada przeplotu: sąsiednie sekcje nigdy nie mają tego samego tła. Ciemne sek
 
 ## 8. Do uzupełnienia przed publikacją (zapytaj właściciela)
 1. **Zdjęcie Mateusza** zamiast placeholdera „MC” (hero, `#doradca`). Najlepiej uśmiechnięte portretowe, jasne tło, pion.
-2. **Czas oddzwonienia** w komunikacie formularza.
-3. **Liczba kanałów** w pakiecie 2000 Mb/s (92 / 93 / 195?).
-4. **Polityka prywatności i zgoda:** dane administratora (imię i nazwisko / firma, adres, e-mail), okres przechowywania i odbiorcy danych. Obecny tekst to **wzór do weryfikacji**.
-5. **Backend formularzy** – gdzie mają trafiać zgłoszenia.
-6. Opcjonalnie: prawdziwe opinie (np. Google) – tylko prawdziwe, z linkiem do źródła.
-7. Zdjęcie `home-lifestyle.webp` jest wygenerowane AI – można podmienić na prawdziwe.
+2. **Liczba kanałów** w pakiecie 2000 Mb/s (92 / 93 / 195?).
+3. **Polityka prywatności:** dane administratora (imię i nazwisko / firma, adres, e-mail), podstawa prawna, okres przechowywania i odbiorcy danych. Obecny tekst to **wzór do weryfikacji**.
+4. Opcjonalnie: prawdziwe opinie (np. Google) – tylko prawdziwe, z linkiem do źródła.
+5. Zdjęcie `home-lifestyle.webp` jest wygenerowane AI – można podmienić na prawdziwe.
 
 ## 9. Jak pracować
 - **Podgląd lokalny:** `python -m http.server 8080` w folderze projektu, potem http://localhost:8080/. Nie otwieraj przez `file://` – modale i fetch mogą nie działać.
@@ -177,7 +174,8 @@ Zasada przeplotu: sąsiednie sekcje nigdy nie mają tego samego tła. Ciemne sek
   - u rejestratora ustaw rekordy A na adresy GitHub Pages (185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153) i CNAME `www` → `<user>.github.io`;
   - włącz „Enforce HTTPS”.
   - ⚠️ Przepięcie DNS wyłączy obecną stronę WordPress – zrób to dopiero po akceptacji klienta.
-- **Formularze:** GitHub Pages nie obsługuje formularzy po stronie serwera. Potrzebny zewnętrzny backend (punkt 6).
+- **Formularze:** obecnie brak. Gdyby wróciły, GitHub Pages wymaga zewnętrznego backendu.
 
 ## Dziennik zmian
 - Wersja startowa: finalny projekt z mockupów (hero z v1, wygląd v2, pakiety i dobór z v3), jasne hero z pasem kropek, router w pudełku, przeplot sekcji, RWD na 16 rozmiarach, linki do dokumentów Netii, wzór RODO, sticky bar tylko „Zadzwoń”.
+- Usunięte formularze „Oddzwonię” (w `#doradca` i modal) oraz wszystkie przyciski „Oddzwonię / Wolę, żebyś oddzwonił”. „Zadzwoń do Mateusza” → „Zadzwoń do mnie”. Polityka prywatności dostosowana (dane z rozmowy/SMS, podstawa prawna do uzupełnienia). CSS v29, JS v23.

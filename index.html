@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="js/lenis.css">
-<link rel="stylesheet" href="css/style.css?v=28">
+<link rel="stylesheet" href="css/style.css?v=29">
 <script>(function(){var h='2';try{var q=new URLSearchParams(location.search).get('hero');if(/^[1-5]$/.test(q||''))h=q;}catch(e){}document.documentElement.setAttribute('data-hero',h);})();</script>
 </head>
 <body>
@@ -54,8 +54,7 @@
     <div class="menu__bottom">
       <a class="btn btn--green btn--lg" href="tel:+48887862459">Zadzwoń: 887 862 459</a>
       <div class="menu__row">
-        <button class="btn btn--glass" data-callback>Oddzwonię do Ciebie</button>
-        <a class="btn btn--glass" href="sms:+48887862459?body=Dzień dobry, proszę o sprawdzenie dostępności Netii pod adresem: ">SMS</a>
+        <a class="btn btn--glass" href="sms:+48887862459?body=Dzień dobry, proszę o sprawdzenie dostępności Netii pod adresem: ">Napisz SMS</a>
       </div>
       <p class="menu__note">Mateusz Czubak · Autoryzowany Partner Netia</p>
     </div>
@@ -103,7 +102,6 @@
         <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
         Zadzwoń: 887 862 459
       </a>
-      <button class="link-btn" type="button" data-callback>Oddzwonię do Ciebie <span aria-hidden="true">›</span></button>
     </div>
     <p class="hero__trust" data-appear="fade" data-delay="0.65"><span>Laur Konsumenta 2022 i 2023</span><i></i><span>Ponad 30 lat Netii</span><i></i><span>Umowa 12 lub 24 mies.</span></p>
 
@@ -242,23 +240,9 @@
       <p class="advisor__line" data-appear="up">Sprawdzę dostępność pod Twoim adresem i powiem, ile zapłacisz w każdym miesiącu.</p>
       <a class="advisor__phone" href="tel:+48887862459" data-appear="up">+48 887 862 459</a>
       <div class="advisor__ctas" data-appear="up">
-        <a class="btn btn--green btn--lg glow" href="tel:+48887862459">Zadzwoń do Mateusza</a>
+        <a class="btn btn--green btn--lg glow" href="tel:+48887862459">Zadzwoń do mnie</a>
         <a class="btn btn--glass btn--lg sms-only" href="sms:+48887862459?body=Dzień dobry, proszę o sprawdzenie dostępności Netii pod adresem: ">Napisz SMS</a>
       </div>
-      <form class="cb" id="cbInline" data-appear="up" novalidate>
-        <p class="cb__t">Wolisz, żebym oddzwonił?</p>
-        <div class="cb__grid">
-          <label><span>Imię</span><input name="name" autocomplete="given-name" required></label>
-          <label><span>Telefon</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
-          <label class="cb__wide"><span>Miejscowość / adres <em>(opcjonalnie)</em></span><input name="addr" autocomplete="street-address"></label>
-        </div>
-        <div class="cb__consent">
-          <label class="cbx"><input type="checkbox" name="consent" value="1" required aria-describedby="cbInline-err"><span class="cbx__box" aria-hidden="true"></span>
-            <span class="cbx__txt">Wyrażam zgodę na kontakt telefoniczny w sprawie oferty Netii. Administratorem danych jest [imię i nazwisko / firma, adres – do uzupełnienia]. Szczegóły w <button type="button" class="tlink cbx__pp" data-modal="privacy">Polityce prywatności</button>.</span></label>
-          <p class="cb__err" id="cbInline-err" role="alert" hidden>Zaznacz zgodę na kontakt, żebym mógł oddzwonić.</p>
-        </div>
-        <button class="btn btn--glass cb__send" type="submit">Oddzwoń do mnie</button>
-      </form>
     </div>
   </div>
 </section>
@@ -272,7 +256,7 @@
       <div class="step" data-appear="up">
         <span class="step__n">1</span>
         <h3>Zadzwoń i podaj adres</h3>
-        <p>Wystarczy ulica i numer domu. Możesz też zostawić numer, a oddzwonię.</p>
+        <p>Wystarczy ulica i numer domu.</p>
       </div>
       <div class="step" data-appear="up" data-delay="0.1">
         <span class="step__n">2</span>
@@ -361,7 +345,6 @@
           <a class="btn btn--green btn--lg r-cta" href="tel:+48887862459">Zadzwoń i zamów ten pakiet</a>
           <p class="r-hint">Powiedz, że chodzi o: <b class="r-say">Internet do 1000 Mb/s + TV (93 kanały)</b></p>
           <div class="r-links">
-            <button type="button" class="tlink" data-callback data-from-picker>Wolę, żebyś oddzwonił ›</button>
             <a class="tlink sms-only-inline" href="sms:+48887862459?body=Dzień dobry, proszę o sprawdzenie dostępności Netii pod adresem: ">Napisz SMS ›</a>
           </div>
         </div>
@@ -464,7 +447,6 @@
     <p class="lead" data-appear="up">Jeden telefon. Powiem Ci, jaka prędkość jest dostępna i która oferta wyjdzie najtaniej.</p>
     <div class="hero__ctas final__ctas" data-appear="up">
       <a class="btn btn--green btn--lg glow" href="tel:+48887862459" data-magnetic="0.15">Zadzwoń: 887 862 459</a>
-      <button class="btn btn--glass btn--lg" data-callback>Oddzwonię do Ciebie</button>
       <a class="btn btn--glass btn--lg sms-only" href="sms:+48887862459?body=Dzień dobry, proszę o sprawdzenie dostępności Netii pod adresem: ">Napisz SMS</a>
     </div>
   </div>
@@ -521,31 +503,6 @@
   </a>
 </div>
 
-<!-- MODAL: CALLBACK -->
-<div class="modal" id="m-callback" role="dialog" aria-modal="true" aria-labelledby="cbTitle" aria-hidden="true">
-  <div class="modal__scrim" data-close></div>
-  <div class="modal__box modal__box--form" data-lenis-prevent>
-    <button class="modal__x" data-close aria-label="Zamknij">×</button>
-    <h3 id="cbTitle">Oddzwonię do Ciebie</h3>
-    <p class="modal__sub">Zostaw imię i numer. Jeśli podasz miejscowość lub adres, od razu sprawdzę dostępność.</p>
-    <p class="cb-pkg" hidden>Pakiet: <b></b></p>
-    <form class="cb" id="cbModal" novalidate>
-      <div class="cb__grid">
-        <label><span>Imię</span><input name="name" autocomplete="given-name" required></label>
-        <label><span>Telefon</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
-        <label class="cb__wide"><span>Miejscowość / adres <em>(opcjonalnie)</em></span><input name="addr" autocomplete="street-address"></label>
-      </div>
-        <div class="cb__consent">
-          <label class="cbx"><input type="checkbox" name="consent" value="1" required aria-describedby="cbModal-err"><span class="cbx__box" aria-hidden="true"></span>
-            <span class="cbx__txt">Wyrażam zgodę na kontakt telefoniczny w sprawie oferty Netii. Administratorem danych jest [imię i nazwisko / firma, adres – do uzupełnienia]. Szczegóły w <button type="button" class="tlink cbx__pp" data-modal="privacy">Polityce prywatności</button>.</span></label>
-          <p class="cb__err" id="cbModal-err" role="alert" hidden>Zaznacz zgodę na kontakt, żebym mógł oddzwonić.</p>
-        </div>
-      <button class="btn btn--green btn--lg cb__send" type="submit">Proszę o telefon</button>
-      <p class="cb__alt">Szybciej? <a href="tel:+48887862459">Zadzwoń: 887 862 459</a></p>
-    </form>
-  </div>
-</div>
-
 <!-- MODAL: CHANNELS (zoomable) -->
 <div class="modal" id="m-kanaly" role="dialog" aria-modal="true" aria-label="Lista kanałów" aria-hidden="true">
   <div class="modal__scrim" data-close></div>
@@ -570,27 +527,24 @@
       <h4>Administrator danych</h4>
       <p>[Imię i nazwisko / nazwa firmy, adres, NIP – do uzupełnienia], niezależny przedstawiciel handlowy Netii. Kontakt: tel. 887 862 459, [e-mail – do uzupełnienia].</p>
       <h4>Jakie dane zbieramy</h4>
-      <p>Imię i numer telefonu, a opcjonalnie miejscowość lub adres, które wpisujesz w formularzu „Oddzwonię do Ciebie”.</p>
+      <p>Numer telefonu i dane, które podasz w rozmowie lub SMS-ie (np. adres do sprawdzenia dostępności).</p>
       <h4>Cel i podstawa prawna</h4>
-      <p>Oddzwonienie do Ciebie i przedstawienie oferty Netii, w tym sprawdzenie dostępności usług pod podanym adresem. Podstawą jest Twoja zgoda (art. 6 ust. 1 lit. a RODO).</p>
+      <p>Przedstawienie oferty Netii, w tym sprawdzenie dostępności usług pod podanym adresem. Podstawa prawna: [do uzupełnienia].</p>
       <h4>Jak długo przechowujemy dane</h4>
-      <p>Do czasu wycofania zgody lub zakończenia kontaktu w sprawie oferty, nie dłużej niż [okres – do uzupełnienia].</p>
+      <p>Do zakończenia kontaktu w sprawie oferty, nie dłużej niż [okres – do uzupełnienia].</p>
       <h4>Odbiorcy danych</h4>
       <p>Netia S.A., jeśli zdecydujesz się zawrzeć umowę [do potwierdzenia]. Dane nie są sprzedawane ani przekazywane innym podmiotom w celach marketingowych.</p>
       <h4>Twoje prawa</h4>
       <p>Masz prawo do dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, wniesienia sprzeciwu oraz do wycofania zgody w dowolnym momencie (bez wpływu na zgodność z prawem przetwarzania przed jej wycofaniem). Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych (PUODO).</p>
       <h4>Pliki cookies</h4>
       <p>Ta strona nie używa plików cookies ani narzędzi analitycznych.</p>
-      <p>Podanie danych jest dobrowolne, ale bez numeru telefonu nie mogę oddzwonić.</p>
     </div>
   </div>
 </div>
 
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
-
 <script>window.MK_SMOOTH = true;</script>
 <script src="js/lenis.min.js"></script>
 <script src="js/motion-kit.js"></script>
-<script src="js/main.js?v=22"></script>
+<script src="js/main.js?v=23"></script>
 </body>
 </html>

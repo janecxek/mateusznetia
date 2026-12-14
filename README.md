@@ -22,10 +22,8 @@ Wszystkie fakty, oferty, zasady designu, decyzje i rzeczy do uzupełnienia są w
 
 ## Do uzupełnienia przed publikacją
 1. Zdjęcie Mateusza (zamiast „MC”).
-2. Czas oddzwonienia w komunikacie formularza.
-3. Liczba kanałów w pakiecie 2000 Mb/s.
-4. Dane administratora w polityce prywatności i zgodzie (tekst jest wzorem do weryfikacji).
-5. Backend formularzy „Oddzwonię”. Na razie to demo i formularze niczego nie wysyłają.
+2. Liczba kanałów w pakiecie 2000 Mb/s.
+3. Dane administratora i podstawa prawna w polityce prywatności (tekst jest wzorem do weryfikacji).
 
 ## Deploy
 GitHub Pages: Settings → Pages → `main` / root. Domena i DNS są opisane w CLAUDE.md, punkt 10.
