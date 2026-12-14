@@ -183,3 +183,4 @@ Zasada przeplotu: sąsiednie sekcje nigdy nie mają tego samego tła. Ciemne sek
 - Wersja startowa: finalny projekt z mockupów (hero z v1, wygląd v2, pakiety i dobór z v3), jasne hero z pasem kropek, router w pudełku, przeplot sekcji, RWD na 16 rozmiarach, linki do dokumentów Netii, wzór RODO, sticky bar tylko „Zadzwoń”.
 - Usunięte formularze „Oddzwonię” (w `#doradca` i modal) oraz wszystkie przyciski „Oddzwonię / Wolę, żebyś oddzwonił”. „Zadzwoń do Mateusza” → „Zadzwoń do mnie”. Polityka prywatności dostosowana (dane z rozmowy/SMS, podstawa prawna do uzupełnienia). CSS v29, JS v23.
 - Deploy: strona działa na Vercelu z automatyczną publikacją z `main` (bez PR).
+- Navbar na komputerze (>1100 px): linki wyśrodkowane w pasku (grid 1fr auto 1fr), przycisk z numerem większy i dosunięty do prawej. CSS v30.
