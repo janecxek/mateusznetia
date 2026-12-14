@@ -21,7 +21,13 @@ img/home-lifestyle.webp   zdjęcie para + TV (wygenerowane AI – podpisane „w
 img/lista-kanalow.webp    lista kanałów w wysokiej rozdzielczości (2331×3308, z oficjalnego PDF Netii)
 img/fiber.webp            tło światłowodu (używane pomocniczo)
 docs/lista-kanalow-netia.pdf  oryginalna lista kanałów Netii (PDF)
+img/og-image.jpg          miniaturka linku (1200×630) dla Facebooka/Messengera/WhatsAppa
+img/icons/icon-*.png      ikony 48/96/192/512 (granat, białe „n”, kropki Netii)
+favicon.ico, apple-touch-icon.png, site.webmanifest
+robots.txt, sitemap.xml
 ```
+
+**SEO:** w `<head>` są canonical, Open Graph, Twitter Card, favicony i JSON-LD (WebSite, Organization, FAQPage). Wszystkie adresy absolutne wskazują na `https://twojanetia.com/` (decyzja właściciela) – także w `robots.txt` i `sitemap.xml`. Miniaturka linku i Google zadziałają w pełni po przepięciu domeny. Zmieniając pytania w FAQ, zmień je też w JSON-LD. Przy większej zmianie treści podbij `<lastmod>` w `sitemap.xml`.
 
 ## 3. Kolejność sekcji (psychologia sprzedaży – NIE zmieniaj kolejności bez powodu)
 
@@ -185,3 +191,4 @@ Zasada przeplotu: sąsiednie sekcje nigdy nie mają tego samego tła. Ciemne sek
 - Deploy: strona działa na Vercelu z automatyczną publikacją z `main` (bez PR).
 - Navbar na komputerze (>1100 px): linki wyśrodkowane w pasku (grid 1fr auto 1fr), przycisk z numerem większy i dosunięty do prawej. CSS v30.
 - `#doradca`: usunięte zdjęcie/placeholder „MC”, sekcja to jedna wyśrodkowana kolumna (nagłówek, tekst, numer, „Zadzwoń do mnie”). CSS v31.
+- SEO: favicon i ikony, miniaturka linku `img/og-image.jpg`, meta OG/Twitter, canonical, JSON-LD (WebSite, Organization, FAQPage), `robots.txt`, `sitemap.xml`, `site.webmanifest`. Adresy na `https://twojanetia.com/`. CSS v32, JS v26.
