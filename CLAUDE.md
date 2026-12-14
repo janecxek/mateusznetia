@@ -166,7 +166,10 @@ Zasada przeplotu: sąsiednie sekcje nigdy nie mają tego samego tła. Ciemne sek
 - **Teksty:** po polsku, krótko i konkretnie (ludzie nie czytają długich tekstów), bez sloganów-trójek i bez obietnic, których nie ma w ofercie.
 - **Commity:** małe, opisowe, po polsku lub angielsku (np. „Oferty: zmiana ceny 2000 Mb/s na 89 zł”).
 
-## 10. Deploy (GitHub Pages)
+## 10. Deploy
+- **Vercel (obecnie):** repo `janecxek/mateusznetia` jest podpięte do Vercela. Każdy push na `main` sam publikuje nową wersję (ok. 1 min), bez pull requestów – decyzja właściciela. Sprawdzone zmiany wypychaj prosto na `main`.
+
+### GitHub Pages (alternatywa, nieużywana)
 - **Repozytorium:** pliki strony w katalogu głównym (root). `index.html` musi być w root.
 - **Włączenie Pages:** GitHub → Settings → Pages → Deploy from a branch → `main` / root.
 - **Domena twojanetia.com:**
@@ -179,3 +182,4 @@ Zasada przeplotu: sąsiednie sekcje nigdy nie mają tego samego tła. Ciemne sek
 ## Dziennik zmian
 - Wersja startowa: finalny projekt z mockupów (hero z v1, wygląd v2, pakiety i dobór z v3), jasne hero z pasem kropek, router w pudełku, przeplot sekcji, RWD na 16 rozmiarach, linki do dokumentów Netii, wzór RODO, sticky bar tylko „Zadzwoń”.
 - Usunięte formularze „Oddzwonię” (w `#doradca` i modal) oraz wszystkie przyciski „Oddzwonię / Wolę, żebyś oddzwonił”. „Zadzwoń do Mateusza” → „Zadzwoń do mnie”. Polityka prywatności dostosowana (dane z rozmowy/SMS, podstawa prawna do uzupełnienia). CSS v29, JS v23.
+- Deploy: strona działa na Vercelu z automatyczną publikacją z `main` (bez PR).
