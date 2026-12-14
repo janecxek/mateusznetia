@@ -21,7 +21,7 @@ Strona jest w pełni statyczna (HTML/CSS/JS) i nie wymaga instalacji ani builda.
 Wszystkie fakty, oferty, zasady designu, decyzje i rzeczy do uzupełnienia są w **[CLAUDE.md](CLAUDE.md)**. Przeczytaj go przed zmianami.
 
 ## Do uzupełnienia przed publikacją
-1. Zdjęcie Mateusza (zamiast „MC”).
+1. Opcjonalnie zdjęcie Mateusza zamiast kółka „MC” w hero.
 2. Liczba kanałów w pakiecie 2000 Mb/s.
 3. Dane administratora i podstawa prawna w polityce prywatności (tekst jest wzorem do weryfikacji).
 

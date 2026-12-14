@@ -30,7 +30,7 @@ docs/lista-kanalow-netia.pdf  oryginalna lista kanałów Netii (PDF)
 | 1 | Hero (bez id, na górze) | **jasne** + przesuwający się pas kolorowych kropek Netii | Od razu: „Internet do 2 Gb/s. Abonament 0 zł do 12 mies.”, zielony „Zadzwoń”, pudełko „Router Wi-Fi za darmo” |
 | 2 | `#oferty` – Internet + telewizja | **granat** | 3 krótkie karty, w środku **2000 Mb/s – „Polecana · najlepsza cena za prędkość”**; przełącznik „Cena na start / Cena po promocji” |
 | 3 | `#pakiety` – Pakiety na każdą kieszeń | jasnoszare | 30 zł (Nowość) i 40 zł |
-| 4 | `#doradca` – Mateusz | granat | Zaufanie zaraz po cenach: „Nie wiesz, który pakiet?”, zdjęcie (placeholder MC), telefon, „Zadzwoń do mnie” |
+| 4 | `#doradca` – Mateusz | granat | Zaufanie zaraz po cenach: „Nie wiesz, który pakiet?”, telefon, „Zadzwoń do mnie” – jedna wyśrodkowana kolumna, bez zdjęcia (decyzja klienta) |
 | 5 | `#jak` – 3 kroki | białe | Zadzwoń/podaj adres → sprawdzam dostępność → montaż |
 | 6 | `#telewizja` | granat | ok. 240 kanałów S/M/L, HD/4K, nagrywanie, Netia GO, HBO Max + Disney+ 25 zł, lista kanałów (modal z zoomem + PDF) |
 | 7 | `#dobierz` – dobór pakietu w 2 pytaniach | białe | Wskazuje realny pakiet, animowana cena, „Zadzwoń i zamów ten pakiet” |
@@ -124,7 +124,7 @@ Zasada przeplotu: sąsiednie sekcje nigdy nie mają tego samego tła. Ciemne sek
 - **Przełącznik cen „Cena na start / po promocji”:** liczby płynnie przeliczają się do 140 / 85 / 70 zł.
 - **Dobór pakietu (`#dobierz`):** 2 pytania („Internet / Internet + TV”, „1–2 / 3–4 / 5+ osób”) → realny pakiet z cennika (np. 5+ → 2000 Mb/s, Internet 1–2 → 30 zł). Przy pakiecie widać „Powiedz, że chodzi o: …”.
 - **Formularzy brak:** formularze i przyciski „Oddzwonię” zostały usunięte na prośbę klienta. Nie dodawaj ich z powrotem bez zgody. Kontakt tylko telefon i SMS.
-- **Przycisk w `#doradca`:** „Zadzwoń do mnie” (pierwsza osoba, spójna z resztą tekstów i zdjęciem Mateusza).
+- **Przycisk w `#doradca`:** „Zadzwoń do mnie” (pierwsza osoba, spójna z resztą tekstów).
 - **Modale:** lista kanałów (zoom + link PDF), polityka prywatności. Zamykanie przez ✕, tło i Esc; Lenis jest zatrzymany, gdy modal jest otwarty.
 - **Mobile:**
   - menu burger (pełny ekran; link zamyka menu i przewija do sekcji);
@@ -148,7 +148,7 @@ Zasada przeplotu: sąsiednie sekcje nigdy nie mają tego samego tła. Ciemne sek
 - **Zakres zmian:** poprawki mobilne rób w media queries tak, żeby **widok 1440 px się nie zmieniał**. Na szerokich ekranach treść jest wyśrodkowana, max ok. 1240 px.
 
 ## 8. Do uzupełnienia przed publikacją (zapytaj właściciela)
-1. **Zdjęcie Mateusza** zamiast placeholdera „MC” (hero, `#doradca`). Najlepiej uśmiechnięte portretowe, jasne tło, pion.
+1. Opcjonalnie **zdjęcie Mateusza** zamiast kółka „MC” w pigułce w hero. Zdjęcie w `#doradca` zostało usunięte na prośbę klienta – nie przywracaj bez zgody.
 2. **Liczba kanałów** w pakiecie 2000 Mb/s (92 / 93 / 195?).
 3. **Polityka prywatności:** dane administratora (imię i nazwisko / firma, adres, e-mail), podstawa prawna, okres przechowywania i odbiorcy danych. Obecny tekst to **wzór do weryfikacji**.
 4. Opcjonalnie: prawdziwe opinie (np. Google) – tylko prawdziwe, z linkiem do źródła.
@@ -184,3 +184,4 @@ Zasada przeplotu: sąsiednie sekcje nigdy nie mają tego samego tła. Ciemne sek
 - Usunięte formularze „Oddzwonię” (w `#doradca` i modal) oraz wszystkie przyciski „Oddzwonię / Wolę, żebyś oddzwonił”. „Zadzwoń do Mateusza” → „Zadzwoń do mnie”. Polityka prywatności dostosowana (dane z rozmowy/SMS, podstawa prawna do uzupełnienia). CSS v29, JS v23.
 - Deploy: strona działa na Vercelu z automatyczną publikacją z `main` (bez PR).
 - Navbar na komputerze (>1100 px): linki wyśrodkowane w pasku (grid 1fr auto 1fr), przycisk z numerem większy i dosunięty do prawej. CSS v30.
+- `#doradca`: usunięte zdjęcie/placeholder „MC”, sekcja to jedna wyśrodkowana kolumna (nagłówek, tekst, numer, „Zadzwoń do mnie”). CSS v31.
